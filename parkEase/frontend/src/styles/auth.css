@@ -1,0 +1,111 @@
+/* Auth pages (login / register) */
+
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 36px 20px;
+}
+
+.auth-card {
+  width: min(440px, 100%);
+  padding: 34px 32px 28px;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-glow);
+  animation: page-in 0.35s ease both;
+}
+
+.auth-head {
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+.auth-head .logo {
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.auth-head h1 {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+
+.auth-head p {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.password-wrap {
+  position: relative;
+}
+
+.password-wrap .input {
+  padding-right: 52px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  font-size: 17px;
+  color: var(--text-muted);
+  transition: var(--transition);
+}
+
+.password-toggle:hover {
+  background: var(--surface-strong);
+  color: var(--text);
+}
+
+.auth-submit {
+  width: 100%;
+  margin-top: 4px;
+  padding: 13px 20px;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.demo-hint {
+  margin-top: 20px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--border-strong);
+  background: var(--surface);
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.demo-hint strong {
+  color: var(--text);
+}
+
+.demo-hint button {
+  border: none;
+  background: none;
+  padding: 0;
+  font: inherit;
+  font-weight: 700;
+  color: var(--accent-blue);
+  cursor: pointer;
+}
+
+.demo-hint button:hover {
+  text-decoration: underline;
+}
