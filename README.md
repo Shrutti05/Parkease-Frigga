@@ -50,7 +50,7 @@ You need Node.js and a MongoDB Atlas cluster.
 
 **Backend**
 ```
-cd backend
+cd parkEase/backend
 npm install
 ```
 Copy `.env.example` to `.env`, fill in the values, then:
@@ -61,7 +61,7 @@ npm run dev
 
 **Frontend** (new terminal)
 ```
-cd frontend
+cd parkEase/frontend
 npm install
 ```
 Create `frontend/.env` containing `VITE_USE_MOCK=false`, then:
@@ -74,9 +74,9 @@ Open http://localhost:5173
 Manually tested: register, login, view slots, book, view bookings, cancel.
 
 ## Screenshots
-![Login](screenshots/login.png)
-![Find Parking](screenshots/slots.png)
-![My Bookings](screenshots/bookings.png)
+![Login](parkEase/screenshots/login.png)
+![Find Parking](parkEase/screenshots/slots.png)
+![My Bookings](parkEase/screenshots/bookings.png)
 
 ## AI Development Experience
 
