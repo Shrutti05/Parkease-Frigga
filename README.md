@@ -77,6 +77,9 @@ Manually tested: register, login, view slots, book, view bookings, cancel.
 ## Code review
  I asked Code0 to review bookingController.js. It said `booking` was an array, so `populate` would fail. I checked and found that `[booking]` takes the first item from the array, and booking works in the app. Outcome: no change needed.
 
+ ## Understanding the integration
+  I asked Code0 how bookingApi.js connects to the backend. I compared its answer with bookingApi.js and routes/bookings.js. The book, my bookings and cancel routes were correct. It was wrong about entry/exit routes existing and about what slotId holds. Outcome: I noted admin booking routes as not built yet.
+
 ## Screenshots
 ![Login](parkEase/screenshots/login.png)
 ![Find Parking](parkEase/screenshots/slots.png)
