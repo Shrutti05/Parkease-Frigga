@@ -73,6 +73,10 @@ Open http://localhost:5173
 ## Testing
 Manually tested: register, login, view slots, book, view bookings, cancel.
 
+
+## Code review
+ I asked Code0 to review bookingController.js. It said `booking` was an array, so `populate` would fail. I checked and found that `[booking]` takes the first item from the array, and booking works in the app. Outcome: no change needed.
+
 ## Screenshots
 ![Login](parkEase/screenshots/login.png)
 ![Find Parking](parkEase/screenshots/slots.png)
